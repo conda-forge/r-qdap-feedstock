@@ -3,7 +3,7 @@
 
 package:
   name: r-qdap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 736e759e3e229b535e21e2434fbc00b1ee27ab59b5f75f5e6903b8ecca6d94fb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
